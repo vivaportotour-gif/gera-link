@@ -1,1 +1,2 @@
-# gera-link
+# Oferta Pronta
+Node.js 20+; sem dependências. Execute `node server.mjs` e abra http://localhost:3000. Opcional: configure MELI_ACCESS_TOKEN no ambiente do servidor, obtido por integração oficial autorizada. O token não vai para o navegador. Sem token, o servidor tenta dados estruturados públicos da página, quando disponíveis. Não contorna bloqueios. URLs de catálogo ou links sociais podem não fornecer uma oferta verificável. Não há garantia de acesso ao preço original. Não foi possível testar a consulta real externamente neste ambiente. Para produção, usar hospedagem Node, HTTPS, limite de tráfego e gestão de tokens; integrar a interface ao Lovable apontando para backend autorizado, com CORS restrito se estiver em outro domínio.
